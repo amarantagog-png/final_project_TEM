@@ -41,4 +41,3 @@ Served as the tested AI for electromagnetic angular momentum in a charge–charg
 
 ---
 
-**Documentation note:** The descriptions are based on the exported conversation transcripts. The shared URLs were supplied by the project author and have not been independently tested for accessibility. Exact model versions are not specified in this log.
